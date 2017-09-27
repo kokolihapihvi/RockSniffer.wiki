@@ -1,6 +1,7 @@
 To configure RockSniffers outputs to suit your needs, edit config/output.json with your favourite text editor
 
 Inside the file, you will see a simple list of output files and their formats:
+```
 {
   "outputs": {
     "song_details.txt": "%SONG_ARTIST% - %SONG_NAME%",
@@ -11,16 +12,18 @@ Inside the file, you will see a simple list of output files and their formats:
     "streaks.txt": "%CURRENT_STREAK%/%HIGHEST_STREAK%"
   }
 }
+```
 
-The format for each output is: "filename.txt": "FORMAT STRING"
+The format for each output is: `"filename.txt": "FORMAT STRING"`
 
 Inside the format string you can use any of the below mentioned output strings
 They will be replaced with data read from the game and written to the specified text file inside the output directory
 
 NOTE: If you want an output to be across multiple lines, add \n where you want the new line to start, for example
-"%ARTIST_NAME%\n%SONG_NAME%" will output on two lines, the first line will be the artist name, the second will be the song name
+`"%ARTIST_NAME%\n%SONG_NAME%"` will output on two lines, the first line will be the artist name, the second will be the song name
 
 Valid output strings are:
+```
 Song info:
 %SONG_ARTIST% = Artist name
 %SONG_NAME% = Song name
@@ -42,3 +45,4 @@ Accuracy info:
 
 Other:
 %SONG_TIMER% = Current song timer
+```
