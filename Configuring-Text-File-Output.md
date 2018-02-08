@@ -1,4 +1,4 @@
-To configure RockSniffers outputs to suit your needs, edit config/output.json with your favourite text editor
+To configure RockSniffers text file outputs to suit your needs, edit config/output.json with your favourite text editor
 
 Inside the file, you will see a simple list of output files and their formats:
 ```
