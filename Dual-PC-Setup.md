@@ -3,7 +3,7 @@ For this to work, make sure that your streaming PC and Rocksmith PC are on the s
 ## With text files
 Make the `output` directory shared over the local network, then continue with normal setup
 
-## With addons (Since V0.1.1)
+## With addons (Since v0.1.1)
 ### On the PC running Rocksmith 2014
 Configure the addon service to listen on your local IP address.
 
