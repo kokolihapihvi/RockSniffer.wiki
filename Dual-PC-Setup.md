@@ -7,7 +7,7 @@ Make the `output` directory shared over the local network, then continue with no
 ### On the PC running Rocksmith 2014
 Configure the addon service to listen on your local IP address.
 
-**In this example we will assume that your local IP address is** `192.168.100`
+**In this example we will assume that your local IP address is** `192.168.0.100`
 
 Edit `addons.json` inside the `config` directory, and input your local IP address
 ```
