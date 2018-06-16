@@ -7,3 +7,6 @@
 6. Repeat step 5 for the other addons available at your discression, they arent madotory .
 7. Return back to the main Rocksniffer folder.
 8. Open up the config folder and then open the addons file and make sure "enableAddons" = true.
+
+If you made it this far the Rocksniffer should work for you. 
+Open up the Rocksniffer.exe file and then Rocksmith 2014: Remastered, the current song overlay should appear on OBS when you start playing a song in Learn A Song mode.
