@@ -1,0 +1,9 @@
+## To get the Rocksniffer working as an overlay on your stream
+1. Download the lastest version of the RockSniffer.
+2. Extract the .zip file into a Rocksniffer folder.
+3. Once extracted, open up the new Rocksniffer folder you have created > addons > current song.
+4. In the current song folder, double click the html file named 'current_song'.
+5. Copy the url and paste into a browser source in OBS or StreamLabs OBS.
+6. Repeat step 5 for the other addons available at your discression, they arent madotory .
+7. Return back to the main Rocksniffer folder.
+8. Open up the config folder and then open the addons file and make sure "enableAddons" = true.
