@@ -7,4 +7,4 @@ RockSniffer is an overlay which Twitch streamers can add to their Rocksmith 2014
 4. Note counter.
 5. Note streak pop-up.
 
-(There is a known bug for the overlay to randomly stick and show the previous song - restarting the app isn't always a guaranteed fix, however it does help resolve the problem.)
+(There is a known bug for the overlay to randomly stick and show the previous song - restarting the app isn't always a guaranteed fix, however it may help resolve the problem.)
