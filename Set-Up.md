@@ -1,7 +1,6 @@
 ## To get the Rocksniffer working as an overlay on your stream
-1a. Download the lastest version of the [RockSniffer.](https://github.com/kokolihapihvi/RockSniffer/releases)
-1b. The project has been converted to .NET 6, you may need to install the .NET 6 runtime to be able to run it
-You can download the runtime here: https://dotnet.microsoft.com/download/dotnet/6.0/runtime
+1. Download the lastest version of the [RockSniffer.](https://github.com/kokolihapihvi/RockSniffer/releases)
+(If you're downloading version 4.0 or later, you will need .NET 6, which you can download [here.](https://dotnet.microsoft.com/download/dotnet/6.0/runtime)
 2. Extract the .zip file into a Rocksniffer folder.
 3. Once extracted, open up the new Rocksniffer folder you have created > addons > current song.
 4. In the current song folder, double click the html file named 'current_song'.
