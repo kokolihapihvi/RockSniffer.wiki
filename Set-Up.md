@@ -1,5 +1,5 @@
 ## To get the Rocksniffer working as an overlay on your stream
-1. Download the lastest version of the RockSniffer.
+1. Download the lastest version of the [RockSniffer](https://github.com/kokolihapihvi/RockSniffer/releases)
 2. Extract the .zip file into a Rocksniffer folder.
 3. Once extracted, open up the new Rocksniffer folder you have created > addons > current song.
 4. In the current song folder, double click the html file named 'current_song'.
@@ -9,4 +9,4 @@
 8. Open up the config folder and then open the addons file and make sure "enableAddons" = true.
 
 If you made it this far the Rocksniffer should work for you. 
-Open up the Rocksniffer.exe file and then Rocksmith 2014: Remastered, the current song overlay should appear on OBS when you start playing a song in Learn A Song mode.
+Open up the Rocksniffer.exe file and then Rocksmith 2014: Remastered, the current song overlay should appear in OBS when you start playing a song in Learn A Song mode.
