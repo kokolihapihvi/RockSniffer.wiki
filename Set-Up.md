@@ -1,5 +1,5 @@
 ## To get the Rocksniffer working as an overlay on your stream
-1. Download the lastest version of the [RockSniffer](https://github.com/kokolihapihvi/RockSniffer/releases)
+1. Download the lastest version of the [RockSniffer.](https://github.com/kokolihapihvi/RockSniffer/releases)
 2. Extract the .zip file into a Rocksniffer folder.
 3. Once extracted, open up the new Rocksniffer folder you have created > addons > current song.
 4. In the current song folder, double click the html file named 'current_song'.
