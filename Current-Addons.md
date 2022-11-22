@@ -4,7 +4,7 @@ This addon produces a window overlay with the current song name, album name, alb
 
 Current_Song = The first iteration we created. A more compact simple version to display the current song.
 
-Current_Song V2 = The second iteration, based on a template [Aishuu](https://www.twitch.tv/aishuu) designed. This version is more like what you would see on Spotify with larger album art with the artist and song above and the song timer and accuracy bar at the bottom. This version also includes post song stats which will give you and progression/ regression from your previous attempt at the song.
+Current_Song V2 = The second iteration, based on a template [Aishuu](https://www.twitch.tv/aishuu) designed. This version is more like what you would see on Spotify with larger album art with the artist and song above and the song timer and accuracy bar at the bottom. This version also includes post song stats which will give you any progression/ regression from your previous attempt at the song.
 
 Current_Song V3.1 LaS = The third iteration, based on something [PoizenJam](https://github.com/PoizenJam) designed. This version is a more arcade-like design. Like the previous version, this has a larger album art than V1 and includes a Notes Hit and Current Streak counter. This also has a display for the song's tuning too.
 
